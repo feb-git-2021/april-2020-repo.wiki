@@ -1,1 +1,3 @@
-This side bar
+* This side bar
+Home
+* About
